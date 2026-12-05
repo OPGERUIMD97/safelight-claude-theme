@@ -40,6 +40,11 @@ Then apply it via **View ▸ Theme**. No build step; `index.js` is the bundle.
 
 ## Changelog
 
+### 1.2.4
+
+- Dialogue colours for Safelight 3.2.9: danger, warning, scrim, and the menu and overlay shadows.
+- A selected row still follows Preferences. Neutral uses surface 3; otherwise the accent at 20%.
+
 ### 1.2.3
 
 - The description matches the README.
